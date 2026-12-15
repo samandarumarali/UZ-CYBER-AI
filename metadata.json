@@ -1,0 +1,6 @@
+{
+  "name": "UZ-CYBER AI - O'zbek Kiberxavfsizlik Tizimi",
+  "description": "O'zbek tilida kiberxavflardan himoya qiluvchi aqlli dasturiy platforma: Phishing tahlili, Havola tekshiruvi, Kod auditi, Android APK xavfsizligi va Kiber Akademiya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
